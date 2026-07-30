@@ -1,0 +1,4 @@
+name: csharp/all-known-operation-algorithm
+version: 1.0.0
+dependencies:
+  codeql/csharp-all: "*"
